@@ -108,12 +108,15 @@ Hardware compatibility can vary. Please test first, keep backups, and report rep
 ```text
 GRAVITY-OS/
 ├── .github/
-│   └── ISSUE_TEMPLATE/
-│       ├── bug_report.md
-│       └── feature_request.md
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   ├── config.yml
+│   │   └── feature_request.md
+│   └── pull_request_template.md
 ├── docs/
 │   ├── FAQ.md
 │   └── INSTALLATION.md
+├── CONTRIBUTING.md
 ├── README.md
 ├── RELEASE_NOTES.md
 └── SUPPORT.md
