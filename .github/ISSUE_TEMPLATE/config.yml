@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup guide and FAQ
+    url: https://github.com/liquidgravity3633-ui/GRAVITY-OS/tree/main/docs
+    about: Read the testing instructions and answers to common questions.
+  - name: Support and issue reporting
+    url: https://github.com/liquidgravity3633-ui/GRAVITY-OS/blob/main/SUPPORT.md
+    about: Check what information to include when reporting a problem.
+  - name: Official GRAVITY OS downloads
+    url: https://gravityos-download.vercel.app/
+    about: Use the official download page for the published ISO.
