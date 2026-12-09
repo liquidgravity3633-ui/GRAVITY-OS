@@ -71,7 +71,7 @@ The ISO is hosted separately because it is approximately 1.23 GB. The GitHub rep
 
 ## 🧭 Start here
 
-New to GRAVITY OS? Read the [Setup and testing guide](docs/INSTALLATION.md) before booting the ISO.
+New to GRAVITY OS? Read the [Setup and testing guide](docs/INSTALLATION.md) before booting the ISO. You can also check the [FAQ](docs/FAQ.md).
 
 1. Open the [official download page](https://gravityos-download.vercel.app/).
 2. Download the x86_64 ISO.
@@ -112,6 +112,7 @@ GRAVITY-OS/
 │       ├── bug_report.md
 │       └── feature_request.md
 ├── docs/
+│   ├── FAQ.md
 │   └── INSTALLATION.md
 ├── README.md
 ├── RELEASE_NOTES.md
