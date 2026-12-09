@@ -22,6 +22,8 @@
 <p align="center">
   <a href="https://gravityos-download.vercel.app/">Official Download</a> ·
   <a href="https://gravityos.edgeone.dev/">Project Website</a> ·
+  <a href="RELEASE_NOTES.md">Release Notes</a> ·
+  <a href="docs/INSTALLATION.md">Setup Guide</a> ·
   <a href="https://github.com/liquidgravity3633-ui/GRAVITY-OS/issues">Report an Issue</a>
 </p>
 
@@ -124,7 +126,7 @@ GRAVITY-OS/
 
 ## 🐛 Found a problem?
 
-Please read [SUPPORT.md](SUPPORT.md) and then [open an issue](https://github.com/liquidgravity3633-ui/GRAVITY-OS/issues). Include the ISO version, whether you used a physical PC or virtual machine, your CPU/GPU where relevant, and the exact steps needed to reproduce the issue. Do not include passwords, private keys, or other personal information.
+Please read [SUPPORT.md](SUPPORT.md) and then [open an issue](https://github.com/liquidgravity3633-ui/GRAVITY-OS/issues). Include the ISO version, whether you used a physical PC or virtual machine, your CPU/GPU where relevant, and the exact steps needed to reproduce the issue. Do not include passwords, private keys, or other personal information. For documentation contributions, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## ⚖️ Credits and licensing
 
