@@ -9,9 +9,7 @@
 
 - [Official download page](https://gravityos-download.vercel.app/)
 - [Direct ISO download](https://www.dropbox.com/scl/fi/hqlja3cc2eku24x19y9sk/GravityOS-9.0-r2-x86_64-FINAL.iso?rlkey=yauyuezd7rh8sayoy574z8s1h&st=yp1uo0up&dl=1)
-- [Project website](https://gravityos.edgeone.dev/
-
-)
+- [Project website](https://gravityos.edgeone.dev/)
 
 ## Image details
 
