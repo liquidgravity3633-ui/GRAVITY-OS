@@ -21,7 +21,6 @@
 
 <p align="center">
   <a href="https://gravityos-download.vercel.app/">Official Download</a> ·
-  <a href="https://gravityos.edgeone.dev/">Project Website</a> ·
   <a href="RELEASE_NOTES.md">Release Notes</a> ·
   <a href="docs/INSTALLATION.md">Setup Guide</a> ·
   <a href="https://github.com/liquidgravity3633-ui/GRAVITY-OS/issues">Report an Issue</a>
